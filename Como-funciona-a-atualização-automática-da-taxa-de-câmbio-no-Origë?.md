@@ -18,6 +18,8 @@ Caso ocorra um erro ao tentar obter a cotação PTAX (como uma falha de conexão
 
 Mensagem de erro exibida ao usuário: *"O BACEN não respondeu."* 
 
-No caso de um erro deste tipo, não há muito a se fazer no sentido tecnológico. Portanto, há duas soluções possíveis: 1. tentar obter clicando no botão de atualizar a PTAX disponível no campo da PTAX, ou o usuário tentar verificar manualmente a cotação diretamente no site do [BACEN](https://www.bcb.gov.br). Essa abordagem visa garantir que o usuário sempre tenha uma alternativa, mesmo quando o serviço automático não estiver disponível.
+No caso de um erro deste tipo, não há muito a se fazer no sentido tecnológico. Portanto, há duas soluções possíveis: 1. tentar obter clicando no botão de atualizar a PTAX disponível no campo da PTAX; 2. usuário tentar verificar manualmente a cotação diretamente no site do [BACEN](https://www.bcb.gov.br). Essa abordagem visa garantir que o usuário sempre tenha uma alternativa, mesmo quando o serviço automático não estiver disponível.
 
 Observe que a periodicidade e o horário de atualização da PTAX podem variar e estão sujeitos a alterações por parte do BACEN.
+
+Artigo atualizado em 2024-09-26.
